@@ -1,0 +1,3 @@
+The Model Context Protocol (MCP) allows modular composition of LLMs with external tools.
+Using MCP, agents can call tools like web search, vector DBs, or file loaders and incorporate
+retrieved context into their reasoning process.

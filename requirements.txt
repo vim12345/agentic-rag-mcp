@@ -1,0 +1,7 @@
+mcp
+ollama
+langchain
+chromadb
+pypdf
+sentence-transformers
+requests

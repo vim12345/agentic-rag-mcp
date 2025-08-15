@@ -1,0 +1,9 @@
+# Example MCP configuration (optional)
+agent:
+  name: rag-agent
+  llm: http://localhost:11434/api/generate
+  max_tokens: 1024
+  temperature: 0.7
+tools:
+  - name: document_search
+    description: Search over documents with ChromaDB
